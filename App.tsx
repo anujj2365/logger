@@ -1,8 +1,4 @@
-/**
- * Workout Logger App
- * Minimal MVP: Add exercises and sets (reps, weight). In-memory only.
- * @format
- */
+
 
 import * as React from 'react';
 import { useEffect, useMemo, useRef, useState } from 'react';
